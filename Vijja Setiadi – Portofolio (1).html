@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vijja Setiadi – Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7fa;--surface:#fff;--ink:#12202e;--muted:#52606f;--line:#d8e0e8;--accent:#2457d6;--accent-ink:#fff;--gold:#b97a00;--gold-bg:#fff3d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1620;--surface:#16212e;--ink:#e8eef5;--muted:#9aa9b8;--line:#263544;--accent:#7aa2ff;--accent-ink:#0e1620;--gold:#f1b94a;--gold-bg:#2b2412;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1620;--surface:#16212e;--ink:#e8eef5;--muted:#9aa9b8;--line:#263544;--accent:#7aa2ff;--accent-ink:#0e1620;--gold:#f1b94a;--gold-bg:#2b2412;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:18px;align-items:center;overflow-x:auto;height:52px;white-space:nowrap}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;margin-right:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 40px;display:grid;gap:36px;grid-template-columns:1.5fr 1fr;align-items:center}
+.hero h1{font-weight:800;font-size:clamp(44px,8vw,84px);letter-spacing:-.03em}
+.hero p.role{font-size:20px;color:var(--muted);margin:14px 0 22px;max-width:30em}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 18px;border-radius:8px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.hero .card{border-top:6px solid var(--gold)}
+.ipk{font:800 72px/1 "Bricolage Grotesque",sans-serif;color:var(--gold)}
+.hero dl{margin:16px 0 0;display:grid;gap:10px}
+.hero dt{font-size:13px;color:var(--muted)}
+.hero dd{margin:0;font-weight:500}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:22px;letter-spacing:-.02em}
+.about{max-width:62ch;font-size:18px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{font:inherit;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px 6px;max-width:72ch}
+.tl li:before{content:"";position:absolute;left:-30px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.tl h3{font-size:20px}
+.tl .meta{color:var(--muted);font-size:14px;margin:3px 0 6px}
+.tl p{margin:0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:14px}
+.sk{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.sk h3{font-size:17px;margin-bottom:10px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.list li{padding-bottom:12px;border-bottom:1px solid var(--line)}
+.list small{display:block;color:var(--muted)}
+.award{background:var(--gold-bg);border-color:var(--gold)}
+footer{padding:40px 0 50px;border-top:1px solid var(--line);color:var(--muted)}
+.slot{position:relative;overflow:hidden;border-radius:10px;background:linear-gradient(135deg,var(--line),var(--surface));display:grid;place-items:center;aspect-ratio:16/9;margin-bottom:12px}
+.slot img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{font-size:38px;opacity:.7}
+.slot.edit{outline:2px dashed var(--accent);cursor:pointer}
+.chg{position:absolute;right:8px;bottom:8px;background:var(--accent);color:var(--accent-ink);font-size:12px;padding:3px 10px;border-radius:999px}
+.hero .slot{aspect-ratio:4/5;margin-bottom:16px}
+.tl .slot{max-width:360px;margin:10px 0 0}
+.gal{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.gal figure{margin:0}.gal .slot{aspect-ratio:4/3;margin:0}
+figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+#editbar{position:fixed;left:0;right:0;bottom:0;padding:10px 20px calc(10px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:1px solid var(--line);display:flex;gap:12px;align-items:center;z-index:9}
+#editbar[hidden]{display:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(620px 420px at 88% -4%,color-mix(in srgb,var(--accent) 24%,transparent),transparent),radial-gradient(520px 400px at -4% 32%,color-mix(in srgb,var(--gold) 16%,transparent),transparent)}
+nav{background:color-mix(in srgb,var(--bg) 72%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+nav a{padding:6px 10px;border-radius:999px;transition:background .2s,color .2s}nav a:hover{background:var(--surface)}
+.hero{padding:72px 0 48px}
+.hero h1{background:linear-gradient(120deg,var(--ink) 30%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hero>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}.hero>aside{animation-delay:.15s}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.card{border-radius:24px;box-shadow:0 1px 2px rgba(20,40,80,.05),0 18px 40px -22px rgba(20,40,80,.35);transition:transform .25s,box-shadow .25s}
+.grid .card:hover{transform:translateY(-5px);box-shadow:0 26px 48px -22px rgba(20,40,80,.45)}
+.hero .card{border-top:1px solid var(--line);background:color-mix(in srgb,var(--surface) 78%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.slot{border-radius:18px}
+.btn{border-radius:999px;padding:12px 22px;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px)}
+.btn.pri{box-shadow:0 10px 24px -10px var(--accent)}
+.tab,.tags span{border-radius:999px}.tab{transition:background .2s}
+section{border-top:0;padding:60px 0 28px}
+h2:after{content:"";display:block;width:46px;height:4px;border-radius:4px;background:var(--accent);margin-top:12px}
+.tl{border-left:0;padding-left:0}
+.tl li{max-width:none;display:grid;grid-template-columns:1fr 250px;gap:0 22px;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:20px 22px;margin-bottom:16px}
+.tl li:before{display:none}
+.tl li .slot{grid-column:2;grid-row:1/4;margin:0;max-width:none;align-self:start}
+.tl h3{grid-column:1}.tl .meta,.tl p{grid-column:1}
+.list li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+footer{border-top:0;padding-top:48px}
+footer .wrap{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:36px 28px}
+@media(max-width:760px){.tl li{grid-template-columns:1fr}.tl li .slot{grid-column:1;grid-row:auto;margin-top:12px}}
+@media(prefers-reduced-motion:reduce){.hero>*{animation:none}.card,.btn{transition:none}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>VS</b><a href="#tentang">Tentang</a><a href="#pengalaman">Pengalaman</a><a href="#galeri">Galeri</a><a href="#proyek">Proyek</a><a href="#keahlian">Keahlian</a><a href="#pencapaian">Pencapaian</a><a href="#kontak">Kontak</a></div></nav>
+
+<header class="wrap hero">
+  <div>
+    <h1>Vijja Setiadi</h1>
+    <p class="role">Lulusan S1 Teknik Informatika yang bekerja di pertemuan antara data, pengembangan web Laravel, dan produksi konten digital.</p>
+    <div class="btns">
+      <a class="btn pri" href="#kontak">Hubungi saya</a>
+      <a class="btn" href="#pengalaman">Lihat pengalaman</a>
+    </div>
+  </div>
+  <aside class="card" aria-label="Ringkasan pendidikan">
+    <div class="slot" data-k="hero" data-ic="🎓" data-alt="Foto Vijja Setiadi"></div>
+    <div class="ipk">4,00</div>
+    <div style="color:var(--muted);margin-top:4px">IPK S1 Teknik Informatika</div>
+    <dl>
+      <div><dt>Universitas</dt><dd>Universitas Semarang, 2022–2026</dd></div>
+      <div><dt>Lulus</dt><dd>30 Juli 2026</dd></div>
+      <div><dt>Predikat</dt><dd>Wisudawan Terbaik, Wisuda ke-77</dd></div>
+    </dl>
+  </aside>
+</header>
+
+<main class="wrap">
+<section id="tentang">
+  <h2>Tentang saya</h2>
+  <p class="about">Saya lulusan S1 Teknik Informatika Universitas Semarang dengan pengalaman merekapitulasi data akreditasi, menyunting paper, mengumpulkan data penelitian, mengembangkan web dengan Laravel, memproduksi konten digital, dan mendukung kegiatan internasionalisasi kampus. Saya terbiasa bekerja teliti, sesuai tenggat, dan dalam tim. Saat ini saya mencari kesempatan magang untuk menerapkan dan mengembangkan kemampuan di bidang teknologi informasi, data, dan konten digital.</p>
+</section>
+
+<section id="pengalaman">
+  <h2>Pengalaman</h2>
+  <div class="tabs" id="tabs" role="group" aria-label="Filter pengalaman"></div>
+  <ol class="tl" id="tl"></ol>
+</section>
+
+<section id="galeri">
+  <h2>Galeri dokumentasi</h2>
+  <div class="gal">
+    <figure><div class="slot" data-k="g1" data-ic="🎓" data-alt="Foto wisuda"></div><figcaption>Wisuda ke-77</figcaption></figure>
+    <figure><div class="slot" data-k="g2" data-ic="🎤" data-alt="Presentasi seminar"></div><figcaption>Presentasi Informatics Festival 2025</figcaption></figure>
+    <figure><div class="slot" data-k="g3" data-ic="💻" data-alt="Operator Zoom SINATTI"></div><figcaption>Operator Zoom SINATTI 2026</figcaption></figure>
+    <figure><div class="slot" data-k="g4" data-ic="📷" data-alt="Dokumentasi kegiatan"></div><figcaption>Dokumentasi kegiatan kampus</figcaption></figure>
+    <figure><div class="slot" data-k="g5" data-ic="🌾" data-alt="Penelitian lapangan"></div><figcaption>Pengumpulan data lapangan</figcaption></figure>
+    <figure><div class="slot" data-k="g6" data-ic="🎨" data-alt="Desain media sosial"></div><figcaption>Desain media sosial</figcaption></figure>
+    <figure><div class="slot" data-k="g7" data-ic="🤝" data-alt="Kegiatan International Office"></div><figcaption>International Office</figcaption></figure>
+    <figure><div class="slot" data-k="g8" data-ic="🏛️" data-alt="FTIK Loud Fest"></div><figcaption>FTIK Loud Fest 2025</figcaption></figure>
+  </div>
+</section>
+
+<section id="proyek">
+  <h2>Proyek</h2>
+  <div class="grid">
+    <article class="card"><div class="slot" data-k="p1" data-ic="🗂️" data-alt="Tampilan sistem kerja sama"></div><h3>Sistem Manajemen Kerja Sama Luar Negeri</h3><p>Untuk International Office, Universitas Semarang. Dibangun dengan Laravel menggunakan metode Prototype, dan dipresentasikan di Seminar Nasional Informatics Festival 2025.</p></article>
+    <article class="card"><div class="slot" data-k="p2" data-ic="📝" data-alt="Tampilan pendaftaran KKN"></div><h3>Sistem Pendaftaran KKN International</h3><p>Sistem pendaftaran peserta KKN International di Universitas Semarang.</p></article>
+    <article class="card"><div class="slot" data-k="p3" data-ic="🌐" data-alt="Tampilan website kelurahan"></div><h3>Website Profil Kelurahan Candirejo</h3><p>Website profil untuk Kelurahan Candirejo, Ungaran.</p></article>
+  </div>
+</section>
+
+<section id="keahlian">
+  <h2>Keahlian</h2>
+  <div class="sk">
+    <div><h3>Teknologi</h3><div class="tags"><span>Laravel</span><span>Pengembangan web</span><span>Metode Prototype</span><span>Sistem informasi kampus</span><span>Basis data</span><span>Routing, switching, wireless</span><span>Microsoft Office</span></div></div>
+    <div><h3>Data dan penulisan</h3><div class="tags"><span>Rekapitulasi dan akurasi data</span><span>Penyuntingan naskah</span><span>Dokumentasi</span></div></div>
+    <div><h3>Konten digital</h3><div class="tags"><span>Desain grafis</span><span>Desain postingan media sosial</span><span>Pengelolaan media sosial</span><span>Fotografi</span><span>Videografi</span><span>Penyuntingan video</span><span>Pengelolaan konten website</span></div></div>
+    <div><h3>Umum</h3><div class="tags"><span>Kerja sama tim</span><span>Komunikasi</span><span>Bahasa Inggris (menengah)</span></div></div>
+  </div>
+</section>
+
+<section id="sertifikasi">
+  <h2>Sertifikasi dan pelatihan</h2>
+  <ul class="list">
+    <li>Information Technology Specialist (ITS) in Databases<small>Certiport (Pearson VUE), Desember 2025 – Desember 2030</small></li>
+    <li>CCNAv7: Switching, Routing, and Wireless Essentials<small>Cisco Networking Academy, Agustus 2023 – Desember 2030</small></li>
+    <li>CCNAv7: Introduction to Networks<small>Cisco Networking Academy, Juli 2023</small></li>
+    <li>Business English Course<small>Bina Bahasa Jaya, September 2023 – Desember 2030</small></li>
+    <li>Beyond Automation: Timeless Skills in the Age of AI<small>Indosat Ooredoo Hutchison Digital Camp, Agustus 2025 – Desember 2030</small></li>
+    <li>Pelatihan Soft Skills Entrepreneurship<small>Olpedia Indonesia, Desember 2022</small></li>
+  </ul>
+</section>
+
+<section id="pencapaian">
+  <h2>Pencapaian</h2>
+  <div class="grid">
+    <article class="card award"><div class="slot" data-k="a1" data-ic="🏆" data-alt="Wisudawan terbaik"></div><h3>Wisudawan Terbaik S1 Teknik Informatika</h3><p>Wisuda ke-77 Universitas Semarang, berdasarkan SK Rektor No. 227/SK/USM.H/1/2026 tanggal 11 Agustus 2026.</p></article>
+    <article class="card"><div class="slot" data-k="a2" data-ic="🎤" data-alt="Presenter seminar nasional"></div><h3>Presenter, Seminar Nasional Informatics Festival 2025</h3><p>Mempresentasikan aplikasi sistem manajemen kerja sama luar negeri berbasis Laravel di forum seminar nasional.</p></article>
+    <article class="card"><div class="slot" data-k="a3" data-ic="🎪" data-alt="FTIK Loud Fest"></div><h3>Perwakilan Prodi di FTIK Loud Fest 2025</h3><p>Mempresentasikan Program Studi S1 Teknik Informatika.</p></article>
+  </div>
+</section>
+</main>
+
+<div id="editbar" hidden><button class="btn pri" id="editbtn" style="font:inherit;cursor:pointer">Mode edit gambar</button><span id="st" role="status">Klik kotak gambar mana pun untuk mengganti.</span></div>
+<footer id="kontak">
+  <div class="wrap">
+    <h2 style="color:var(--ink)">Kontak</h2>
+    <p>Terbuka untuk kesempatan magang di bidang teknologi informasi, data, dan konten digital.</p>
+    <div class="btns">
+      <a class="btn pri" href="mailto:vijjasetiadi23@gmail.com">vijjasetiadi23@gmail.com</a>
+      <a class="btn" href="https://wa.me/6281227063518">WhatsApp 0812-2706-3518</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+var cats={all:"Semua",data:"Data dan akreditasi",konten:"Konten dan media",riset:"Riset",intl:"Kegiatan internasional"};
+var xp=[
+["data","Asisten Administrasi Akreditasi Program Studi Teknik Informatika","FTIK Universitas Semarang · Juni – September 2026","Mengumpulkan dan menginventarisasi data, mengelompokkan dan menyusun dokumen pendukung, memeriksa kelengkapan data, dan menata berkas untuk penyusunan dokumen akreditasi."],
+["konten","Editor Paper dan Operator Zoom SINATTI 2026","FTIK Universitas Semarang · April – Agustus 2026","Menyunting paper peserta seminar nasional (tata bahasa, penulisan, format). Sebagai operator Zoom, mengatur sesi serta mengelola peserta dan pemateri agar seminar daring berjalan lancar."],
+["riset","Anggota Tim Pengumpulan Data Penelitian Disertasi","PT Bhumi Pandanaran Sejahtera (RPH Penggaron) · Desember 2025 – Januari 2026","Turun ke lokasi untuk mencatat dan mendokumentasikan data secara sistematis bagi penelitian S3 “Pengembangan Framework Blockchain dalam Penelusuran dan Keberlanjutan Daging Segar Halal dengan Metode Crow Search Algorithm”."],
+["konten","Tim Dokumentasi dan Editor PkM","SMA Advent Semarang · November 2025","Memotret dan merekam PkM tentang pemanfaatan AI untuk modul ajar berdiferensiasi, lalu mengedit dan mengunggahnya di Instagram."],
+["data","Asisten Tim Akreditasi","International Office, Universitas Semarang · 2025","Membantu menyiapkan data dan dokumen akreditasi International Office."],
+["intl","Asisten Penerimaan Mahasiswa Asing","Universitas Semarang · 2025","Menginput data pendaftar mahasiswa asing ke sistem pendaftaran dan membantu proses penerimaannya."],
+["intl","Satgas The Development of Ecommerce and Logistics in China","Fakultas Ekonomi dan Bisnis, Universitas Semarang · Maret 2025","Terlibat sebagai satgas dalam kegiatan tersebut."],
+["konten","Magang Desain Media Sosial, Editor Website dan Video","International Office · Agustus 2024 – September 2025","Membuat desain postingan media sosial, mengelola dan memperbarui konten website, serta mengedit video publikasi dan dokumentasi."],
+["konten","Tim Dokumentasi dan Editor Kegiatan Internasional","Universitas Semarang · 2024 – 2025","Memotret, merekam, dan mengedit kegiatan The Summer Space 2025, USM Internationalization and Development (2024), implementasi MoU dengan Universitas Negros Occidental - Recoletos, dan inbound mobility Central Luzon State University."],
+["intl","Satgas PkM dan KKN International","International Office, Universitas Semarang · 2024 dan 2025","Mendampingi pelaksanaan program dari pendaftaran peserta hingga kepulangan."],
+["intl","Asisten Tim Kunjungan Kerja Sama","BRIN, Jakarta · Oktober 2024","Membantu kunjungan kerja sama untuk meningkatkan kegiatan riset dan pengabdian masyarakat."],
+["intl","Satgas Studi Tiru Pengelolaan Kelas Internasional","Universitas Muhammadiyah Surakarta · September 2024","Terlibat sebagai satgas dalam kunjungan studi tiru."],
+["riset","Asisten Penelitian Disertasi","Desa Wisata Agroforestri Lerep · September 2024","Membantu pengumpulan data lapangan dan mendokumentasikan penelitian pengembangan desa wisata."],
+["konten","Perekam dan Editor Video Pembelajaran","Keperluan Sertifikasi Dosen · Juni – Juli 2024","Merekam dan mengedit video pembelajaran hingga siap digunakan."]
+];
+var cur="all",tabs=document.getElementById("tabs"),tl=document.getElementById("tl");
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function draw(){
+  tabs.innerHTML=Object.keys(cats).map(function(k){return '<button class="tab" data-k="'+k+'" aria-pressed="'+(k===cur)+'">'+cats[k]+'</button>'}).join("");
+  var ic={data:"📊",konten:"🎬",riset:"🔬",intl:"🌏"};
+  tl.innerHTML=xp.map(function(e,i){return [e,i]}).filter(function(p){return cur==="all"||p[0][0]===cur}).map(function(p){var e=p[0];
+    return '<li><h3>'+esc(e[1])+'</h3><div class="meta">'+esc(e[2])+'</div><p>'+esc(e[3])+'</p><div class="slot" data-k="xp'+p[1]+'" data-ic="'+ic[e[0]]+'" data-alt="'+esc(e[1])+'"></div></li>'}).join("");
+  if(window.fill)fill();
+}
+tabs.addEventListener("click",function(ev){var b=ev.target.closest(".tab");if(b){cur=b.dataset.k;draw()}});
+var imgs={},assets=null,ref=null,editOn=false;
+function fill(){document.querySelectorAll(".slot").forEach(function(s){var id=imgs[s.dataset.k],ok=typeof id==="string"&&/^[0-9a-f]{32}$/.test(id);
+ s.innerHTML=ok?'<img src="/_blob/'+id+'" alt="'+esc(s.dataset.alt||"")+'" loading="lazy">':'<span class="ph" aria-hidden="true">'+(s.dataset.ic||"🖼️")+'</span>';
+ s.classList.toggle("edit",editOn);
+ if(editOn){s.innerHTML+='<span class="chg">'+(ok?"Ganti":"Tambah")+' gambar</span>';s.tabIndex=0;s.setAttribute("role","button")}else{s.removeAttribute("tabindex");s.removeAttribute("role")}})}
+window.fill=fill;
+var st=document.getElementById("st");
+function pick(s){var inp=document.createElement("input");inp.type="file";inp.accept="image/*";
+ inp.onchange=function(){var f=inp.files[0];if(!f)return;st.textContent="Mengunggah…";
+  assets.upload(f).then(function(r){var m=Object.assign({},imgs);m[s.dataset.k]=r.id;return ref.set(m).then(function(){imgs=m;fill();st.textContent="Tersimpan."})})
+  .catch(function(e){st.textContent="Gagal mengunggah: "+(e&&e.message||"coba lagi")})};inp.click()}
+document.addEventListener("click",function(ev){var s=ev.target.closest(".slot");if(s&&editOn)pick(s)});
+document.addEventListener("keydown",function(ev){if((ev.key==="Enter"||ev.key===" ")&&editOn&&ev.target.classList&&ev.target.classList.contains("slot")){ev.preventDefault();pick(ev.target)}});
+document.getElementById("editbtn").onclick=function(){editOn=!editOn;this.textContent=editOn?"Selesai edit":"Mode edit gambar";fill()};
+(async function(){try{if(!window.claude)return;var u=await claude.use("user"),db=await claude.use("db");assets=await claude.use("assets");
+ if(db){ref=db.collection("site").doc("images");ref.onSnapshot(function(s){imgs=s.data()||{};fill()},function(){})}
+ if(u&&db&&assets&&await u.canEdit())document.getElementById("editbar").hidden=false}catch(e){}})();
+draw();
+</script>
+</body>
+</html>
